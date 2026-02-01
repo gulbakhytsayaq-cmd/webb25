@@ -1,0 +1,1307 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      .container {
+        display: flex;
+        flex-direction: column;
+        gap: 30px;
+      }
+      .line1 {
+        width: auto;
+        height: 60px;
+        background-color: rgb(255, 255, 255);
+        display: flex;
+        justify-content: space-around;
+        border-bottom: 1px solid black;
+        border-top: 1px solid black;
+        padding-left: 50px;
+        padding-right: 50px;
+      }
+      .line2 {
+        display: flex;
+        flex-direction: column;
+        padding-top: 50px;
+        padding-left: 120px;
+        padding-right: 120px;
+      }
+      .menuBtn {
+        display: none;
+      }
+      .mobileMenu {
+        display: none;
+        flex-direction: column;
+        gap: 15px;
+        background-color: white;
+        width: 100%;
+        padding: 15px;
+      }
+
+      .mobileMenu p {
+        margin: 0;
+        font-size: 16px;
+        cursor: pointer;
+      }
+      .card {
+        display: flex;
+        gap: 10px;
+      }
+      .card1 {
+        display: flex;
+        flex-direction: column;
+      }
+      .card2 {
+        display: flex;
+        flex-direction: column;
+      }
+      .cardd {
+        display: flex;
+        gap: 10px;
+        padding-top: 30px;
+      }
+      .line7 {
+        width: auto;
+        height: 390px;
+        background-color: rgb(228, 228, 228);
+        display: flex;
+        flex-direction: column;
+        padding-left: 120px;
+        padding-right: 120px;
+      }
+      .box {
+        display: flex;
+        gap: 15px;
+      }
+
+      @media (max-width: 768px) {
+        .line1 {
+          flex-direction: column;
+          height: auto;
+          gap: 10px;
+          padding: 10px;
+          align-items: center;
+        }
+        .mobileMenu.active {
+          display: flex;
+        }
+
+        .line1 .first p,
+        .line1 .second p {
+          display: none;
+        }
+
+        .line1 .second img {
+          display: none;
+        }
+        .menuBtn {
+          display: flex;
+        }
+
+        .line2 {
+          padding: 20px;
+        }
+
+        .card {
+          flex-direction: column;
+          align-items: center;
+        }
+
+        .card1 img {
+          width: 100% !important;
+          height: auto !important;
+        }
+
+        .cardd {
+          flex-direction: column;
+        }
+
+        .line4 {
+          flex-wrap: wrap;
+          padding-left: 20px;
+        }
+
+        .indicator {
+          width: 100% !important;
+        }
+
+        .line5 img {
+          width: 100% !important;
+          height: auto !important;
+        }
+
+        .west {
+          position: static !important;
+          text-align: center;
+          padding: 20px;
+        }
+
+        .line6 {
+          flex-direction: column;
+          padding: 20px;
+        }
+
+        .line7 {
+          height: auto;
+          padding: 20px;
+        }
+
+        .box {
+          flex-direction: column;
+          align-items: center;
+        }
+
+        .line8 {
+          flex-direction: column;
+          padding: 20px;
+        }
+
+        .about2 {
+          flex-wrap: wrap;
+          justify-content: center;
+        }
+
+        .with {
+          width: 100% !important;
+        }
+
+        .line9 {
+          flex-direction: column;
+          padding: 20px;
+        }
+
+        .search input {
+          width: 100% !important;
+          margin-bottom: 10px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <div class="line1">
+        <h1 style="margin-top: 10px">GALLUP</h1>
+
+        <div class="menuBtn">
+          <img src="menu.jpeg" />
+        </div>
+        <div class="mobileMenu">
+          <p>Workplace Advisory ></p>
+          <p>CliftonStrengths ></p>
+          <p>Research & Polling ></p>
+          <p>Courses & Events ></p>
+          <p>News & Insights ></p>
+          <hr />
+          <p>Shop</p>
+          <p>Sign in</p>
+        </div>
+
+        <div style="display: flex; gap: 30px" class="first">
+          <p>Workplace ADvisory</p>
+          <p>CliftonStrengths</p>
+          <p>Research & Polling</p>
+          <p>Courses & Events</p>
+          <p>News & Insights</p>
+        </div>
+
+        <div style="display: flex; gap: 25px" class="second">
+          <p>Shop</p>
+          <p>Sigh in</p>
+          <img
+            style="width: 30px; height: 25px; margin-top: 15px"
+            src="search.jpeg"
+          />
+        </div>
+      </div>
+
+      <div class="line2">
+        <div class="card">
+          <div class="card1">
+            <img style="width: 420px; height: 230px" src="first.webp" />
+            <p
+              style="
+                font-size: 13px;
+                font-family:
+                  Trebuchet MS,
+                  Lucida Sans Unicode,
+                  Lucida Grande,
+                  Lucida Sans,
+                  Arial,
+                  sans-serif;
+                color: rgb(9, 105, 51);
+              "
+            >
+              WORKPLACE
+            </p>
+            <h1 style="font-size: 23px; margin-top: -5px">
+              U.S. Employee Engagement Declines From <br />
+              2020 Peak
+            </h1>
+            <p
+              style="
+                font-size: 17px;
+                font-family:
+                  Trebuchet MS,
+                  Lucida Sans Unicode,
+                  Lucida Grande,
+                  Lucida Sans,
+                  Arial,
+                  sans-serif;
+                margin-top: -5px;
+              "
+            >
+              Employee engagement has fallen from its 2020 peak,<br />
+              with sharp drops among younger workers as role <br />clarity,
+              feeling cared about and development erode.
+            </p>
+          </div>
+          <div class="card1">
+            <img style="width: 420px; height: 230px" src="second.webp" />
+            <p
+              style="
+                font-size: 13px;
+                font-family:
+                  Trebuchet MS,
+                  Lucida Sans Unicode,
+                  Lucida Grande,
+                  Lucida Sans,
+                  Arial,
+                  sans-serif;
+                color: rgb(9, 105, 51);
+              "
+            >
+              WORKPLACE
+            </p>
+            <h1 style="font-size: 23px; margin-top: -5px">
+              Frequent Use of AI in the Workplace<br />
+              Continued to Rise in Q4
+            </h1>
+            <p
+              style="
+                font-size: 17px;
+                font-family:
+                  Trebuchet MS,
+                  Lucida Sans Unicode,
+                  Lucida Grande,
+                  Lucida Sans,
+                  Arial,
+                  sans-serif;
+                margin-top: -5px;
+              "
+            >
+              Frequent use of AI in the workplace has continued to rise, while
+              overall use has remained level. Use varies widely by industry,
+              role type and job level.
+            </p>
+          </div>
+          <div class="card1">
+            <img style="width: 420px; height: 230px" src="four.webp" />
+            <p
+              style="
+                font-size: 13px;
+                font-family:
+                  Trebuchet MS,
+                  Lucida Sans Unicode,
+                  Lucida Grande,
+                  Lucida Sans,
+                  Arial,
+                  sans-serif;
+                color: rgb(9, 105, 51);
+              "
+            >
+              WORKPLACE
+            </p>
+            <h1 style="font-size: 23px; margin-top: -5px">
+              Span of Control: What's the Optimal Team <br />Size for Managers?
+            </h1>
+            <p
+              style="
+                font-size: 17px;
+                font-family:
+                  Trebuchet MS,
+                  Lucida Sans Unicode,
+                  Lucida Grande,
+                  Lucida Sans,
+                  Arial,
+                  sans-serif;
+                margin-top: -5px;
+              "
+            >
+              The ideal span of control isn't universal. Gallup research shows
+              that a manager's talent and how they spend their time affect
+              performance when managing larger teams.
+            </p>
+          </div>
+        </div>
+        <div class="cardd">
+          <div class="card2">
+            <img style="width: 270px; height: 130px" src="5.webp" />
+            <p
+              style="
+                font-size: 12px;
+                font-family:
+                  Trebuchet MS,
+                  Lucida Sans Unicode,
+                  Lucida Grande,
+                  Lucida Sans,
+                  Arial,
+                  sans-serif;
+                color: rgb(9, 105, 51);
+              "
+            >
+              WORLD
+            </p>
+            <h1 style="font-size: 18px; margin-top: -5px">
+              U.S. Leadership Approval Drops <br />Among NATO Allies
+            </h1>
+            <p
+              style="
+                font-size: 15px;
+                font-family:
+                  Trebuchet MS,
+                  Lucida Sans Unicode,
+                  Lucida Grande,
+                  Lucida Sans,
+                  Arial,
+                  sans-serif;
+                margin-top: -5px;
+              "
+            >
+              U.S. leadership approval within NATO <br />countries fell sharply
+              in 2025, dropping <br />
+              14 percentage points to 21%.
+            </p>
+          </div>
+          <div class="card2">
+            <img style="width: 270px; height: 130px" src="6.webp" />
+            <p
+              style="
+                font-size: 12px;
+                font-family:
+                  Trebuchet MS,
+                  Lucida Sans Unicode,
+                  Lucida Grande,
+                  Lucida Sans,
+                  Arial,
+                  sans-serif;
+                color: rgb(9, 105, 51);
+              "
+            >
+              WORLD
+            </p>
+            <h1 style="font-size: 18px; margin-top: -5px">
+              When Good Frontline Workers <br />Make Bad Supervisors
+            </h1>
+            <p
+              style="
+                font-size: 15px;
+                font-family:
+                  Trebuchet MS,
+                  Lucida Sans Unicode,
+                  Lucida Grande,
+                  Lucida Sans,
+                  Arial,
+                  sans-serif;
+                margin-top: -5px;
+              "
+            >
+              Promoting top frontline performers into<br />
+              supervisors can backfire. Gallup data <br />show why promoting
+              based on<br />
+              supervisory talent and <br />offering managerial training matters.
+            </p>
+          </div>
+          <div class="card2">
+            <img style="width: 270px; height: 130px" src="7.webp" />
+            <p
+              style="
+                font-size: 12px;
+                font-family:
+                  Trebuchet MS,
+                  Lucida Sans Unicode,
+                  Lucida Grande,
+                  Lucida Sans,
+                  Arial,
+                  sans-serif;
+                color: rgb(9, 105, 51);
+              "
+            >
+              WORLD
+            </p>
+            <h1 style="font-size: 18px; margin-top: -5px">
+              New High of 45% in U.S. <br />Identify as Political<br />
+              Independents
+            </h1>
+            <p
+              style="
+                font-size: 15px;
+                font-family:
+                  Trebuchet MS,
+                  Lucida Sans Unicode,
+                  Lucida Grande,
+                  Lucida Sans,
+                  Arial,
+                  sans-serif;
+                margin-top: -5px;
+              "
+            >
+              A new high of 45% of U.S. adults <br />
+              identified as political independents in <br />
+              2025.
+            </p>
+          </div>
+          <div style="display: flex; flex-direction: column" class="trend">
+            <h1 style="font-size: 23px; margin-top: -20px">
+              Trending Insights
+            </h1>
+
+            <h2
+              style="
+                font-size: 15px;
+                padding-left: 10px;
+                padding-bottom: 15px;
+                border-left: 3px solid green;
+                border-bottom: 1px solid rgb(225, 225, 225);
+              "
+            >
+              Volunteerism Has Recovered From Pandemic Low
+            </h2>
+            <h2
+              style="
+                font-size: 15px;
+                padding-left: 10px;
+                padding-bottom: 15px;
+                border-left: 3px solid green;
+                border-bottom: 1px solid rgb(225, 225, 225);
+              "
+            >
+              Perceived Threat From Big Business Growing
+            </h2>
+            <h2
+              style="
+                font-size: 15px;
+                padding-left: 10px;
+                padding-bottom: 15px;
+                border-left: 3px solid green;
+                border-bottom: 1px solid rgb(225, 225, 225);
+              "
+            >
+              How Russia's and Ukraine's Neighbors See Them
+            </h2>
+            <h2
+              style="
+                font-size: 15px;
+                padding-left: 10px;
+                padding-bottom: 15px;
+                border-left: 3px solid green;
+                border-bottom: 1px solid rgb(225, 225, 225);
+              "
+            >
+              EU Earns Steady, High Approval Across the Bloc
+            </h2>
+            <h2
+              style="
+                font-size: 15px;
+                padding-left: 10px;
+                padding-bottom: 15px;
+                border-left: 3px solid green;
+                border-bottom: 1px solid rgb(225, 225, 225);
+              "
+            >
+              Nurses Continue to Lead in Honesty and Ethics Ratings
+            </h2>
+          </div>
+        </div>
+      </div>
+      <div
+        style="
+          display: flex;
+          flex-direction: column;
+          padding-left: 120px;
+          padding-top: 20px;
+        "
+        class="line3"
+      >
+        <h1>Global Indicators</h1>
+        <p style="font-size: 20px; color: rgb(124, 124, 124)">
+          Measuring progress on what matters most to workplaces and societies at
+          large.
+        </p>
+      </div>
+      <div
+        style="display: flex; gap: 15px; padding-left: 120px; padding-top: 20px"
+        class="line4"
+      >
+        <div
+          style="
+            width: 200px;
+            height: 230px;
+            background-color: white;
+            border: 1px solid rgb(209, 209, 209);
+          "
+          class="indicator"
+        >
+          <img style="width: 200px; height: 100px" src="indi1.webp" />
+          <p
+            style="
+              font-size: 13px;
+              font-family:
+                Trebuchet MS,
+                Lucida Sans Unicode,
+                Lucida Grande,
+                Lucida Sans,
+                Arial,
+                sans-serif;
+              color: rgb(0, 128, 60);
+              margin-left: 10px;
+            "
+          >
+            INDICATOR
+          </p>
+          <h2 style="font-size: 18px; margin-left: 10px">
+            Employee Engagement
+          </h2>
+        </div>
+        <div
+          style="
+            width: 200px;
+            height: 230px;
+            background-color: white;
+            border: 1px solid rgb(209, 209, 209);
+          "
+          class="indicator"
+        >
+          <img style="width: 200px; height: 100px" src="indi2.webp" />
+          <p
+            style="
+              font-size: 13px;
+              font-family:
+                Trebuchet MS,
+                Lucida Sans Unicode,
+                Lucida Grande,
+                Lucida Sans,
+                Arial,
+                sans-serif;
+              color: rgb(0, 128, 60);
+              margin-left: 10px;
+            "
+          >
+            INDICATOR
+          </p>
+          <h2 style="font-size: 18px; margin-left: 10px">
+            Artificial Intelligence
+          </h2>
+        </div>
+        <div
+          style="
+            width: 200px;
+            height: 230px;
+            background-color: white;
+            border: 1px solid rgb(209, 209, 209);
+          "
+          class="indicator"
+        >
+          <img style="width: 200px; height: 100px" src="indi3.webp" />
+          <p
+            style="
+              font-size: 13px;
+              font-family:
+                Trebuchet MS,
+                Lucida Sans Unicode,
+                Lucida Grande,
+                Lucida Sans,
+                Arial,
+                sans-serif;
+              color: rgb(0, 128, 60);
+              margin-left: 10px;
+            "
+          >
+            INDICATOR
+          </p>
+          <h2 style="font-size: 18px; margin-left: 10px">Hybrid Work</h2>
+        </div>
+        <div
+          style="
+            width: 200px;
+            height: 230px;
+            background-color: white;
+            border: 1px solid rgb(209, 209, 209);
+          "
+          class="indicator"
+        >
+          <img style="width: 200px; height: 100px" src="indi4.webp" />
+          <p
+            style="
+              font-size: 13px;
+              font-family:
+                Trebuchet MS,
+                Lucida Sans Unicode,
+                Lucida Grande,
+                Lucida Sans,
+                Arial,
+                sans-serif;
+              color: rgb(0, 128, 60);
+              margin-left: 10px;
+            "
+          >
+            INDICATOR
+          </p>
+          <h2 style="font-size: 18px; margin-left: 10px">
+            Economic <br />Performance & <br />Financial Security
+          </h2>
+        </div>
+        <div
+          style="
+            width: 200px;
+            height: 230px;
+            background-color: white;
+            border: 1px solid rgb(209, 209, 209);
+          "
+          class="indicator"
+        >
+          <img style="width: 200px; height: 100px" src="indi5.webp" />
+          <p
+            style="
+              font-size: 13px;
+              font-family:
+                Trebuchet MS,
+                Lucida Sans Unicode,
+                Lucida Grande,
+                Lucida Sans,
+                Arial,
+                sans-serif;
+              color: rgb(0, 128, 60);
+              margin-left: 10px;
+            "
+          >
+            INDICATOR
+          </p>
+          <h2 style="font-size: 18px; margin-left: 10px">
+            Life Evaluation Index
+          </h2>
+        </div>
+        <div
+          style="
+            width: 200px;
+            height: 230px;
+            background-color: white;
+            border: 1px solid rgb(209, 209, 209);
+          "
+          class="indicator"
+        >
+          <img style="width: 200px; height: 100px" src="indi6.webp" />
+          <p
+            style="
+              font-size: 13px;
+              font-family:
+                Trebuchet MS,
+                Lucida Sans Unicode,
+                Lucida Grande,
+                Lucida Sans,
+                Arial,
+                sans-serif;
+              color: rgb(0, 128, 60);
+              margin-left: 10px;
+            "
+          >
+            INDICATOR
+          </p>
+          <h2 style="font-size: 18px; margin-left: 10px">
+            Employee Retention & <br />Attraction
+          </h2>
+        </div>
+      </div>
+      <div class="line5">
+        <img style="width: 1540px; height: 360px" src="third.webp" />
+        <div
+          style="
+            display: flex;
+            flex-direction: column;
+            position: absolute;
+            top: 1510px;
+            text-align: center;
+          "
+          class="west"
+        >
+          <p
+            style="
+              font-size: 16px;
+              color: green;
+              font-family:
+                Trebuchet MS,
+                Lucida Sans Unicode,
+                Lucida Grande,
+                Lucida Sans,
+                Arial,
+                sans-serif;
+              margin-left: 450px;
+              margin-top: -10px;
+            "
+          >
+            FEATURED RESEARCH
+          </p>
+          <h1
+            style="
+              color: white;
+              font-size: 40px;
+              margin-left: 450px;
+              margin-top: -1px;
+            "
+          >
+            West Health-Gallup Center <br />
+            on Healthcare
+          </h1>
+          <p style="color: white; margin-left: 480px; margin-top: -10px">
+            The West Health-Gallup Center on Healthcare in America delivers
+            rigorous research and data-<br />driven insights to elevate public
+            voices and drive meaningful conversations about the nation's
+            <br />healthcare system.
+          </p>
+          <button
+            style="
+              width: 150px;
+              height: 30px;
+              background-color: green;
+              color: black;
+              border: none;
+              margin-left: 700px;
+              margin-top: 10px;
+            "
+          >
+            VISIT THE CENTER
+          </button>
+        </div>
+      </div>
+      <div
+        style="
+          padding-top: 30px;
+          padding-left: 120px;
+          padding-right: 50px;
+          display: flex;
+          gap: 20px;
+        "
+        class="line6"
+      >
+        <div style="display: flex; flex-direction: column" class="first">
+          <h1>
+            New State Rankings Expose <br />Cracks in America’s<br />
+            Healthcare System
+          </h1>
+          <p>
+            A first-of-its-kind West Health-Gallup study shows that America’s
+            healthcare<br />
+            system is not working for everyone, offering a state-by-state look
+            at how <br />people experience cost, quality and access to care
+            across all 50 states and<br />
+            the District of Columbia.
+          </p>
+        </div>
+        <div style="display: flex; gap: 20px" class="second">
+          <img style="width: 300px; height: 140px" src="8.webp" />
+          <div style="display: flex; flex-direction: column" class="text">
+            <p
+              style="
+                font-size: 13px;
+                font-family:
+                  Trebuchet MS,
+                  Lucida Sans Unicode,
+                  Lucida Grande,
+                  Lucida Sans,
+                  Arial,
+                  sans-serif;
+                color: green;
+              "
+            >
+              WELLDEING
+            </p>
+            <h2 style="font-size: 17px; margin-top: -10px">
+              How Do Americans Experience<br />Healtheare in Their State
+            </h2>
+          </div>
+        </div>
+      </div>
+      <div class="line7">
+        <h1>More Reports</h1>
+        <div class="box">
+          <div
+            style="
+              width: 300px;
+              height: 280px;
+              padding-bottom: 10px;
+              background-color: white;
+              border: 1px solid rgb(191, 185, 185);
+            "
+            class="box1"
+          >
+            <img style="width: 300px; height: 130px" src="9.webp" />
+            <p
+              style="
+                font-size: 15px;
+                color: green;
+                font-family:
+                  Trebuchet MS,
+                  Lucida Sans Unicode,
+                  Lucida Grande,
+                  Lucida Sans,
+                  Arial,
+                  sans-serif;
+                padding-left: 20px;
+              "
+            >
+              REPORT
+            </p>
+            <h2 style="font-size: 18px; padding-left: 20px">
+              State of the Global Workplace<br />
+              Report
+            </h2>
+          </div>
+          <div
+            style="
+              width: 300px;
+              height: 280px;
+              padding-bottom: 10px;
+              background-color: white;
+              border: 1px solid rgb(191, 185, 185);
+            "
+            class="box1"
+          >
+            <img style="width: 300px; height: 130px" src="10.webp" />
+            <p
+              style="
+                font-size: 15px;
+                color: green;
+                font-family:
+                  Trebuchet MS,
+                  Lucida Sans Unicode,
+                  Lucida Grande,
+                  Lucida Sans,
+                  Arial,
+                  sans-serif;
+                padding-left: 20px;
+              "
+            >
+              REPORT
+            </p>
+            <h2 style="font-size: 18px; padding-left: 20px">
+              State of the Global Workplace<br />
+              Report
+            </h2>
+          </div>
+          <div
+            style="
+              width: 300px;
+              height: 280px;
+              padding-bottom: 10px;
+              background-color: white;
+              border: 1px solid rgb(191, 185, 185);
+            "
+            class="box1"
+          >
+            <img style="width: 300px; height: 130px" src="11.webp" />
+            <p
+              style="
+                font-size: 15px;
+                color: green;
+                font-family:
+                  Trebuchet MS,
+                  Lucida Sans Unicode,
+                  Lucida Grande,
+                  Lucida Sans,
+                  Arial,
+                  sans-serif;
+                padding-left: 20px;
+              "
+            >
+              REPORT
+            </p>
+            <h2 style="font-size: 18px; padding-left: 20px">
+              State of the Global Workplace<br />
+              Report
+            </h2>
+          </div>
+          <div
+            style="
+              width: 300px;
+              height: 280px;
+              padding-bottom: 10px;
+              background-color: white;
+              border: 1px solid rgb(191, 185, 185);
+            "
+            class="box1"
+          >
+            <img style="width: 300px; height: 130px" src="12.webp" />
+            <p
+              style="
+                font-size: 15px;
+                color: green;
+                font-family:
+                  Trebuchet MS,
+                  Lucida Sans Unicode,
+                  Lucida Grande,
+                  Lucida Sans,
+                  Arial,
+                  sans-serif;
+                padding-left: 20px;
+              "
+            >
+              REPORT
+            </p>
+            <h2 style="font-size: 18px; padding-left: 20px">
+              State of the Global Workplace<br />
+              Report
+            </h2>
+          </div>
+        </div>
+      </div>
+      <div
+        style="
+          display: flex;
+          gap: 25px;
+          padding-left: 120px;
+          padding-top: 30px;
+          border-bottom: 4px solid green;
+          padding-bottom: 50px;
+        "
+        class="line8"
+      >
+        <div style="display: flex; flex-direction: column" class="about">
+          <p
+            style="
+              color: green;
+              font-size: 16px;
+              font-family:
+                Trebuchet MS,
+                Lucida Sans Unicode,
+                Lucida Grande,
+                Lucida Sans,
+                Arial,
+                sans-serif;
+            "
+          >
+            ABOUT GALLUP
+          </p>
+          <h1 style="font-size: 40px">
+            Analytics & Advice <br />That Empower<br />
+            Leaders
+          </h1>
+          <p
+            style="
+              font-family:
+                Trebuchet MS,
+                Lucida Sans Unicode,
+                Lucida Grande,
+                Lucida Sans,
+                Arial,
+                sans-serif;
+              font-size: 20px;
+            "
+          >
+            We provide data no one else has, to help you <br />
+            make decisions no one else can. And we go<br />
+            beyond research to help your organization<br />
+            maximize human potential.
+          </p>
+          <p
+            style="
+              color: green;
+              font-family:
+                Trebuchet MS,
+                Lucida Sans Unicode,
+                Lucida Grande,
+                Lucida Sans,
+                Arial,
+                sans-serif;
+              font-size: 18px;
+            "
+          >
+            LEARN MORE ABOUT US >
+          </p>
+        </div>
+        <div
+          style="display: flex; flex-direction: column; gap: 15px"
+          class="col"
+        >
+          <div style="display: flex; gap: 15px" class="about2">
+            <div
+              style="
+                display: flex;
+                flex-direction: column;
+                width: 210px;
+                height: 300px;
+                border: 1px solid black;
+              "
+              class="our"
+            >
+              <p
+                style="
+                  color: green;
+                  font-size: 13px;
+                  font-family:
+                    Trebuchet MS,
+                    Lucida Sans Unicode,
+                    Lucida Grande,
+                    Lucida Sans,
+                    Arial,
+                    sans-serif;
+                  padding-left: 10px;
+                "
+              >
+                OUR EXPERIENCE
+              </p>
+              <h1 style="font-size: 25px; padding-left: 10px">90+ years</h1>
+              <p
+                style="
+                  font-family:
+                    Trebuchet MS,
+                    Lucida Sans Unicode,
+                    Lucida Grande,
+                    Lucida Sans,
+                    Arial,
+                    sans-serif;
+                  font-size: 17px;
+                  padding-left: 10px;
+                "
+              >
+                of public opinion survey <br />research expertise.
+              </p>
+              <h2 style="font-size: 20px; padding-left: 10px">
+                See our latest <br />insights >
+              </h2>
+            </div>
+
+            <div
+              style="
+                display: flex;
+                flex-direction: column;
+                width: 210px;
+                height: 300px;
+                border: 1px solid black;
+              "
+              class="our"
+            >
+              <p
+                style="
+                  color: green;
+                  font-size: 13px;
+                  font-family:
+                    Trebuchet MS,
+                    Lucida Sans Unicode,
+                    Lucida Grande,
+                    Lucida Sans,
+                    Arial,
+                    sans-serif;
+                  padding-left: 10px;
+                "
+              >
+                OUR EXPERIENCE
+              </p>
+              <h1 style="font-size: 25px; padding-left: 10px">90+ years</h1>
+              <p
+                style="
+                  font-family:
+                    Trebuchet MS,
+                    Lucida Sans Unicode,
+                    Lucida Grande,
+                    Lucida Sans,
+                    Arial,
+                    sans-serif;
+                  font-size: 17px;
+                  padding-left: 10px;
+                "
+              >
+                of public opinion survey <br />research expertise.
+              </p>
+              <h2 style="font-size: 20px; padding-left: 10px">
+                See our latest <br />insights >
+              </h2>
+            </div>
+
+            <div
+              style="
+                display: flex;
+                flex-direction: column;
+                width: 210px;
+                height: 300px;
+                border: 1px solid black;
+              "
+              class="our"
+            >
+              <p
+                style="
+                  color: green;
+                  font-size: 13px;
+                  font-family:
+                    Trebuchet MS,
+                    Lucida Sans Unicode,
+                    Lucida Grande,
+                    Lucida Sans,
+                    Arial,
+                    sans-serif;
+                  padding-left: 10px;
+                "
+              >
+                OUR EXPERIENCE
+              </p>
+              <h1 style="font-size: 25px; padding-left: 10px">90+ years</h1>
+              <p
+                style="
+                  font-family:
+                    Trebuchet MS,
+                    Lucida Sans Unicode,
+                    Lucida Grande,
+                    Lucida Sans,
+                    Arial,
+                    sans-serif;
+                  font-size: 17px;
+                  padding-left: 10px;
+                "
+              >
+                of public opinion survey <br />research expertise.
+              </p>
+              <h2 style="font-size: 20px; padding-left: 10px">
+                See our latest <br />insights >
+              </h2>
+            </div>
+
+            <div
+              style="
+                display: flex;
+                flex-direction: column;
+                width: 210px;
+                height: 300px;
+                border: 1px solid black;
+              "
+              class="our"
+            >
+              <p
+                style="
+                  color: green;
+                  font-size: 13px;
+                  font-family:
+                    Trebuchet MS,
+                    Lucida Sans Unicode,
+                    Lucida Grande,
+                    Lucida Sans,
+                    Arial,
+                    sans-serif;
+                  padding-left: 10px;
+                "
+              >
+                OUR EXPERIENCE
+              </p>
+              <h1 style="font-size: 25px; padding-left: 10px">90+ years</h1>
+              <p
+                style="
+                  font-family:
+                    Trebuchet MS,
+                    Lucida Sans Unicode,
+                    Lucida Grande,
+                    Lucida Sans,
+                    Arial,
+                    sans-serif;
+                  font-size: 17px;
+                  padding-left: 10px;
+                "
+              >
+                of public opinion survey <br />research expertise.
+              </p>
+              <h2 style="font-size: 20px; padding-left: 10px">
+                See our latest <br />insights >
+              </h2>
+            </div>
+          </div>
+
+          <div
+            style="
+              display: flex;
+              flex-direction: column;
+              width: 890px;
+              height: 200px;
+              border: 1px solid black;
+            "
+            class="with"
+          >
+            <h1 style="padding-left: 10px">Connect With Us</h1>
+            <p style="padding-left: 10px">
+              Learn how we can help you solve your most important challenges.
+            </p>
+            <h3 style="padding-left: 10px">Contact Us ></h3>
+          </div>
+        </div>
+      </div>
+      <div style="display: flex; gap: 50px" class="line9">
+        <div style="display: flex; gap: 4px; margin-top: 90px" class="icon">
+          <img style="width: 40px; height: 40px" src="in.jpeg" />
+          <img style="width: 40px; height: 40px" src="x.jpeg" />
+          <img style="width: 40px; height: 40px" src="ins.jpeg" />
+          <img style="width: 40px; height: 40px" src="face.jpeg" />
+          <img style="width: 40px; height: 40px" src="tube.jpeg" />
+        </div>
+        <div style="display: flex; flex-direction: column" class="us">
+          <p>About Us</p>
+          <p>Careers</p>
+          <p>Location</p>
+          <p>News</p>
+          <p>Store</p>
+        </div>
+        <div
+          style="
+            display: flex;
+            flex-direction: column;
+            border-right: 2px solid black;
+            padding-right: 50px;
+          "
+          class="center"
+        >
+          <p>Media center</p>
+          <p>Callup Speakers</p>
+          <p>Customer Support</p>
+          <button
+            style="
+              width: 120px;
+              height: 30px;
+              border: none;
+              background-color: green;
+              color: black;
+            "
+          >
+            CONTACT US
+          </button>
+        </div>
+        <div class="search">
+          <p style="font-size: 25px">Subscribe to Our Latest Insights</p>
+          <input
+            style="
+              width: 600px;
+              height: 30px;
+              background-color: rgb(233, 230, 230);
+              border: none;
+            "
+            type="text"
+            placeholder="Your Email Address"
+          />
+          <button
+            style="
+              width: 120px;
+              height: 30px;
+              background-color: green;
+              color: black;
+            "
+          >
+            SIGN UP
+          </button>
+        </div>
+      </div>
+    </div>
+    <script>
+      const menuBtn = document.querySelector(".menuBtn");
+      const mobileMenu = document.querySelector(".mobileMenu");
+
+      menuBtn.addEventListener("click", () => {
+        mobileMenu.classList.toggle("active");
+      });
+    </script>
+  </body>
+</html>
